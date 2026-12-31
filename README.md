@@ -18,7 +18,7 @@ class AnushBohra:
         self.location  = "Dehradun, India"
         self.interests = ["Cybersecurity", "Software",
                           "Physics & 3D", "Spiders"]
-        self.currently = "Building Knowledge Cards"
+        self.currently = "Learning by building"
 
     def say_hi(self):
         print("Thanks for dropping by!")
@@ -37,8 +37,6 @@ me.say_hi()
 
 | 🚀 Project | 📝 Description | 🛠️ Status |
 |:---:|:---:|:---:|
-| 🗂️ **Knowledge Cards** | Mobile app to capture and revisit what you learn (React Native, Expo) | 🔥 In development |
-| 🐾 **PawPal** | Desktop animal companion with productivity tools | ⚡ In progress |
 | ⚛️ **Hydrogen Atom Engine** | Bohr and quantum model visualizer in Node.js, built at Folio Custom with AI assistance | ✅ Completed |
 | 🌌 [**Ursina Engine Sandbox**](https://github.com/Anush-bohra/Ursina-engine) | Step-by-step 3D progression in Python: cameras, collisions, UI | 🧪 Learning |
 
